@@ -6,7 +6,7 @@ I am a data driven professional leveraging my background in operations and logis
 ---
 
 ### Tech Stacks
-* **Languages:** [Python, SQL, DAX]
+* **Languages:** [SQL, Python, DAX]
 * **Visualization Tools:** [Power BI]
 * **Data Tools:** [Power Query, Pandas, Numpy, Jupyter Notebooks, PostgreSQL, DBEAVER]
 
