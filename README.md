@@ -28,7 +28,7 @@ Below are a few projects demonstrating my analytical skills:
 * **Links:** [View Repository & Dashboard](https://github.com/mcken-04/apex-logistics-operations-dashboard)
 
 
-#### 3. Real Estate Investment ROI Calculator & market Analysis
+#### 3. Real Estate Investment ROI Calculator & Market Analysis
 > Progressed through a complete ELT for Zillow raw market data for both Home Value Index (ZHVI) and Observed Rent Index (ZORI). To create an ROI calculator for clients to input their property investment information by ZIP code to view the investment projections of that region.
 * **Tech Used:** Excel, Power Query
 * **Link:** [View Repository & Dashboard](https://github.com/mcken-04/real-estate-market-analyzer)
