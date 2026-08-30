@@ -7,8 +7,8 @@ I am a data driven professional leveraging my background in operations and logis
 
 ### Tech Stacks
 * **Languages:** [SQL, Python, DAX]
-* **Visualization Tools:** [Power BI]
-* **Data Tools:** [Power Query, Pandas, Numpy, Jupyter Notebooks, PostgreSQL, DBEAVER]
+* **Visualization Tools:** [Power BI, Excel]
+* **Data Tools:** [Power Query, Excel, Pandas, Numpy, Jupyter Notebooks, PostgreSQL, DBEAVER]
 
 ---
 
@@ -32,6 +32,12 @@ Below are a few projects demonstrating my analytical skills:
 > Progressed through a complete ELT for Zillow raw market data for both Home Value Index (ZHVI) and Observed Rent Index (ZORI). To create an ROI calculator for clients to input their property investment information by ZIP code to view the investment projections of that region.
 * **Tech Used:** Excel, Power Query
 * **Link:** [View Repository & Dashboard](https://github.com/mcken-04/real-estate-market-analyzer)
+
+
+#### 4. Forgeline Industries: Production Scheduling & Delay Analysis
+> Engineered an automated ETL pipeline using "drop and refresh" architecture to ingest, clean, and standardized messy manufacturing data. Constructed a Star Schema mode and developed a Power BI command center featuring a weekly Machine Scheduling Heatmap to track machine utilization and identify physical bottlenecks.
+* **Tech Used:** Python, Pandas, Excel, Power Query, Power BI, DAX
+* **Links:** [View Repository & Dashbaord](https://github.com/mcken-04/forgeline-production-scheduling)
 
 ---
 
